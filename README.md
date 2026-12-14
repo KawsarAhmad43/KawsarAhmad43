@@ -2,6 +2,17 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&color=0000FF&size=32&center=true&vCenter=true&width=900&height=60&lines=Hello+World!+👋+I'm+Md.+Kawsar+Ahmad;Software+Engineer+|+Researcher+|+AI+Enthusiast;" alt="Typing SVG" />
 </h1>
 
+<p align="center">
+  <strong>Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd.</strong> | Dhaka, Bangladesh
+</p>
+
+<p align="center">
+  I build production AI/ML and full-stack systems, focusing on Edge Computing (NVIDIA Jetson Orin &amp; Xavier, TensorRT-LLM), GraphRAG, Explainable AI, and Bangla NLP (<code>KawsarAhmad/amar-bangla-embed</code>). Previously Senior AI/ML Engineer at Mediusware (Hotelinking on AWS) and Software Engineer at Nogor Solutions Ltd. (Bangladesh Navy Ration &amp; Clothing System, BEPZA Online Portal, FBCCI). Creator of a clinically validated Bangladesh Dengue dataset on Mendeley Data and Kaggle.
+</p>
+
+<p align="center">
+  <strong>Portfolio:</strong> <a href="https://kawsarahmad.vercel.app/">kawsarahmad.vercel.app</a>
+</p>
 
 
 
@@ -18,7 +29,7 @@
    <a href="https://www.hackerrank.com/ahmad43">
     <img src="https://img.shields.io/badge/HackerRank-ahmad43-success" alt="beecrowd" />
   </a>
-  <a href="https://www.linkedin.com/in/md-kawsar-ahmad-77800a105/">
+  <a href="https://www.linkedin.com/in/md-kawsar-ahmad-77800a105/"> 
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
@@ -35,6 +46,28 @@
   </a>
   <a href="https://github.com/KawsarAhmad43/">
     <img src="https://komarev.com/ghpvc/?username=KawsarAhmad43" alt="visitors" />
+  </a>
+
+    <a href="https://kawsarahmad.vercel.app/">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-kawsarahmad.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/datasets/kawsarahmad/">
+    <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-kawsarahmad-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://huggingface.co/KawsarAhmad">
+    <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-KawsarAhmad-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=IHEY4rgAAAAJ&hl=en">
+    <img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Md.%20Kawsar%20Ahmad-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+  <a href="https://orcid.org/0009-0004-9258-2331">
+    <img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0004--9258--2331-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
+  </a>
+  <a href="https://www.researchgate.net/profile/Md-Kawsar-Ahmad-2?ev=hdr_xprf">
+    <img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-Md.%20Kawsar%20Ahmad-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" />
+  </a>
+  <a href="https://data.mendeley.com/datasets/zdtc3n6xv2/5">
+    <img alt="Mendeley Data" src="https://img.shields.io/badge/Mendeley%20Data-Dengue%20Dataset-8C1515?style=for-the-badge" />
   </a>
 
 
@@ -140,8 +173,8 @@
 - 🌍 I'm mostly active with the **Laravel**
 - 🌱 Learning all about **Machine Learning & Laravel**
 - 💬 Ping me about **Laravel**, **PHP**, **API**, **Machine Learning**, **Vuejs**, **Java**
-- 📫 Reach me: [linkedin.com/in/md-kawsar-ahmad](https://www.linkedin.com/in/md-kawsar-ahmad-77800a105/)
-- 📝 Checkout my [Portfolio](https://kawsarahmad43.github.io/me/).
+- 📫 Reach me: [linkedin.com/in/md-kawsar-ahmad](https://www.linkedin.com/in/kawsar-ahmad-dev/)
+- 📝 Checkout my [Portfolio](https://kawsarahmad.vercel.app/).
 
 
 
@@ -152,6 +185,27 @@
 <a href="https://www.gmail.com">kaleon299@gmail.com
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height=25>
 </a>
+ <a href="https://kawsarahmad.vercel.app/">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-kawsarahmad.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.kaggle.com/datasets/kawsarahmad/">
+    <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-kawsarahmad-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+  <a href="https://huggingface.co/KawsarAhmad">
+    <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-KawsarAhmad-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=IHEY4rgAAAAJ&hl=en">
+    <img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Md.%20Kawsar%20Ahmad-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+  <a href="https://orcid.org/0009-0004-9258-2331">
+    <img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0004--9258--2331-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
+  </a>
+  <a href="https://www.researchgate.net/profile/Md-Kawsar-Ahmad-2?ev=hdr_xprf">
+    <img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-Md.%20Kawsar%20Ahmad-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" />
+  </a>
+  <a href="https://data.mendeley.com/datasets/zdtc3n6xv2/5">
+    <img alt="Mendeley Data" src="https://img.shields.io/badge/Mendeley%20Data-Dengue%20Dataset-8C1515?style=for-the-badge" />
+  </a>
 </p>
 
 
