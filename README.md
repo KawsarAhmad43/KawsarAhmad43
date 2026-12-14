@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&color=0000FF&size=32&center=true&vCenter=true&width=900&height=60&lines=Hello+World!+👋+I'm+Md.+Kawsar+Ahmad;Lead+AI%2FML+Engineer+|+Researcher+|+AI+Enthusiast;" alt="Typing SVG" />
 </h1>
 
-<p align="center">
+<!-- <p align="center">
   <strong>Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd.</strong> | Dhaka, Bangladesh
 </p>
 
@@ -12,7 +12,22 @@
 
 <p align="center">
   <strong>Portfolio:</strong> <a href="https://kawsarahmad.vercel.app/">kawsarahmad.vercel.app</a>
+</p> -->
+
+
+
+
+<p align="center">
+  <strong>Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd.</strong> · Dhaka, Bangladesh
 </p>
+
+> **About Me**
+>
+> - **Current Role:** Associate Manager &amp; AI/ML Lead at **Falcon Communication Ltd.**, building production AI/ML and full-stack systems.
+> - **Core Focus:** Edge Computing on **NVIDIA Jetson Orin &amp; Xavier** (TensorRT-LLM), **GraphRAG**, **Explainable AI**, and **Bangla NLP** (`KawsarAhmad/amar-bangla-embed`).
+> - **Previous Experience:** Senior AI/ML Engineer at **Mediusware** (Hotelinking on AWS) and Software Engineer at **Nogor Solutions Ltd.** (Bangladesh Navy Ration &amp; Clothing System, BEPZA Online Portal, FBCCI).
+> - **Open Research:** Creator of a clinically validated **Bangladesh Dengue Dataset** on Mendeley Data and Kaggle.
+> - **Portfolio:** [kawsarahmad.vercel.app](https://kawsarahmad.vercel.app/)
 
 
 
