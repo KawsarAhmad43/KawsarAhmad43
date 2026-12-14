@@ -15,19 +15,31 @@
 </p> -->
 
 
-
-
 <p align="center">
-  <strong>Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd.</strong> · Dhaka, Bangladesh
+  <strong>Associate Manager &amp; AI/ML Lead at Falcon Communication Ltd.</strong> · Dhaka, Bangladesh ·
+  <a href="https://kawsarahmad.vercel.app/"><strong>kawsarahmad.vercel.app</strong></a>
 </p>
 
-> **About Me**
->
-> - **Current Role:** Associate Manager &amp; AI/ML Lead at **Falcon Communication Ltd.**, building production AI/ML and full-stack systems.
-> - **Core Focus:** Edge Computing on **NVIDIA Jetson Orin &amp; Xavier** (TensorRT-LLM), **GraphRAG**, **Explainable AI**, and **Bangla NLP** (`KawsarAhmad/amar-bangla-embed`).
-> - **Previous Experience:** Senior AI/ML Engineer at **Mediusware** (Hotelinking on AWS) and Software Engineer at **Nogor Solutions Ltd.** (Bangladesh Navy Ration &amp; Clothing System, BEPZA Online Portal, FBCCI).
-> - **Open Research:** Creator of a clinically validated **Bangladesh Dengue Dataset** on Mendeley Data and Kaggle.
-> - **Portfolio:** [kawsarahmad.vercel.app](https://kawsarahmad.vercel.app/)
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%">
+      <h3>Leadership &amp; Engineering</h3>
+      <ul>
+        <li><b>Current Role:</b> Associate Manager &amp; AI/ML Lead at <b>Falcon Communication Ltd.</b></li>
+        <li><b>Previous:</b> Senior AI/ML Engineer at <b>Mediusware</b> (Hotelinking on AWS)</li>
+        <li><b>GovTech &amp; Defense:</b> Contributed to <b>Bangladesh Navy</b> Ration &amp; Clothing System, <b>BEPZA</b> Online Portal, and <b>FBCCI</b> at Nogor Solutions Ltd.</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <h3>Edge AI &amp; Open Research</h3>
+      <ul>
+        <li><b>Edge Computing:</b> <b>NVIDIA Jetson Orin &amp; Xavier</b> (TensorRT-LLM, localized RAG)</li>
+        <li><b>AI &amp; NLP:</b> GraphRAG, Explainable AI (XAI), and Bangla NLP (<code>KawsarAhmad/amar-bangla-embed</code>)</li>
+        <li><b>Open Data:</b> Clinically validated <b>Bangladesh Dengue Dataset</b> on Mendeley Data &amp; Kaggle</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 
 
